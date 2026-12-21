@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=I+build+things+with+code+%F0%9F%9A%80;Exploring+cybersecurity+%F0%9F%94%90;Learning.+Building.+Improving.+%E2%9C%A8" alt="Animated typing text: I build things with code, explore cybersecurity, and keep learning" />
 
 <p>
-  <a href="https://github.com/a30571-dev"><img src="https://img.shields.io/badge/GitHub-a30571--dev-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+  <a href="https://github.com/KapishKumar-Pro"><img src="https://img.shields.io/badge/GitHub-KapishKumar--Pro-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-7C3AED?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity" />
   <img src="https://img.shields.io/badge/Status-Always%20learning-0891B2?style=for-the-badge&logo=bookstack&logoColor=white" alt="Always learning" />
 </p>
@@ -64,23 +64,21 @@ A Discord bot paired with a web dashboard. This project brings together bot feat
 The third-party stats and language-card images were removed because their public image service was not loading reliably. These direct GitHub links always work and show the live account activity and repositories:
 
 <p>
-  <a href="https://github.com/a30571-dev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse%20projects-4F46E5?style=for-the-badge&logo=github" alt="Browse Kapish's repositories" /></a>
-  <a href="https://github.com/a30571-dev?tab=overview"><img src="https://img.shields.io/badge/Overview-GitHub%20activity-0891B2?style=for-the-badge&logo=github" alt="View GitHub activity" /></a>
+  <a href="https://github.com/KapishKumar-Pro?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse%20projects-4F46E5?style=for-the-badge&logo=github" alt="Browse Kapish's repositories" /></a>
+  <a href="https://github.com/KapishKumar-Pro?tab=overview"><img src="https://img.shields.io/badge/Overview-GitHub%20activity-0891B2?style=for-the-badge&logo=github" alt="View GitHub activity" /></a>
 </p>
 
-GitHub's language breakdown is calculated from code in public repositories, so the [repositories page](https://github.com/a30571-dev?tab=repositories) is the reliable place to see it. README stats cards require an external service; they cannot be made dependable just by changing their image URLs. To have live cards, the stats service needs to be self-hosted and configured separately.
+GitHub's language breakdown is calculated from code in public repositories, so the [repositories page](https://github.com/KapishKumar-Pro?tab=repositories) is the reliable place to see it. README stats cards require an external service; they cannot be made dependable just by changing their image URLs. To have live cards, the stats service needs to be self-hosted and configured separately.
 
 ## 🐍 Contribution Animation
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a30571-dev/portofolio/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/a30571-dev/portofolio/output/github-snake.svg" />
-    <img alt="Animated snake moving through Kapish's GitHub contribution graph" src="https://raw.githubusercontent.com/a30571-dev/portofolio/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KapishKumar-Pro/Portfolio/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KapishKumar-Pro/Portfolio/output/github-snake.svg" />
+    <img alt="Animated snake moving through Kapish's GitHub contribution graph" src="https://raw.githubusercontent.com/KapishKumar-Pro/Portfolio/output/github-snake.svg" />
   </picture>
 </div>
-
-*This image will show after the contribution-snake GitHub Actions workflow is added and successfully run.*
 
 ## 🌱 What I'm Exploring
 
@@ -95,7 +93,7 @@ GitHub's language breakdown is calculated from code in public repositories, so t
 
 ### ✨ Learn something. Build something. Repeat.
 
-<a href="https://github.com/a30571-dev?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20projects-View%20repositories-4F46E5?style=for-the-badge&logo=github" alt="Explore my repositories" /></a>
+<a href="https://github.com/KapishKumar-Pro?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20projects-View%20repositories-4F46E5?style=for-the-badge&logo=github" alt="Explore my repositories" /></a>
 
 <sub>Thanks for visiting my profile! 👾</sub>
 
